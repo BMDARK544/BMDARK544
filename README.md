@@ -13,7 +13,7 @@
 
 ## 👨‍💻 About Me
 
-I'm an Information Technology student who enjoys learning programming and building applications. I'm interested in software development, game development, and exploring different technologies. I enjoy turning ideas into working projects while continuously improving my skills as a developer.
+I'm a lazy Information Technology student who enjoys learning programming and building applications. I'm interested in software development, game development, and exploring different technologies. I enjoy turning ideas into working projects while continuously improving my skills as a developer.
 
 ## 🛠️ My Skills
 
